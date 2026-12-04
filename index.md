@@ -1,7 +1,7 @@
-Privacy Policy for [Your App Name]
+Privacy Policy for SeniorCallText
 
 Effective Date: December 3, 2026
-[Your App Name] ("we," "our," or "the app") is committed to protecting your privacy. This Privacy Policy explains how your information is handled when you use our mobile application.
+SeniorCallText our is committed to protecting your privacy. This Privacy Policy explains how your information is handled when you use our mobile application.
 
 1. Information We Do Not Collect
 
@@ -33,4 +33,4 @@ If we update this Privacy Policy in the future, the updated version will be post
 7. Contact Us
 
 If you have any questions about this Privacy Policy or the app, please contact us at:
-Email: [your-email@example.com]
+Email: Lucio.Mauro.Silveira@gmail.com
